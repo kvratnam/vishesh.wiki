@@ -7,11 +7,8 @@ Welcome to the vishesh wiki!
 | Content Cell  | Content Cell  |
 
 {|
-|+ The table's caption
 |-
-|Cell 1 || Cell 2 || Cell 3
+| A || B
 |-
-|Cell A
-|Cell B
-|Cell C
+| C || D
 |}

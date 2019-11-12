@@ -6,7 +6,6 @@ Welcome to the vishesh wiki!
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
- |     |     |
-|-----|-----|
-|Foo  |37   |
-|Bar  |101  |
+[]()  | 
+------|------
+Row 1 | row 2

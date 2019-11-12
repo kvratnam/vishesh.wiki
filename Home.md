@@ -6,9 +6,9 @@ Welcome to the vishesh wiki!
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
-# cat example.md
+$ cat example.md
 aa|bb|cc
 --|--|--
 ee|ff|gg 
 
-# markdown-pdf example.md
+$ markdown-pdf example.md

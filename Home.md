@@ -6,9 +6,6 @@ Welcome to the vishesh wiki!
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
-**"1"** &nbsp;&nbsp;&nbsp; fklsdfjsld fskldfj sdsd flsjdflsjdflsjdf skldfj sdflskfj sdsldjfsdlf sdlfj sddlfjsdf sldfj 
-                sflj s sdfjsdf sdfj sdlfjsdflkjs flskdf sdfljsd
-**"1"** &nbsp;&nbsp;&nbsp;<pre> fklsdfjsld fskldfj sdsd flsjdflsjdflsjdf skldfj sdflskfj sdsldjfsdlf sdlfj sddlfjsdf sldfj 
-                sflj s sdfjsdf sdfj sdlfjsdflkjs flskdf sdfljsdf </pre>
-**"1"** &nbsp;&nbsp;&nbsp;<pre> fklsdfjsld fskldfj sdsd flsjdflsjdflsjdf skldfj sdflskfj sdsldjfsdlf sdlfj sddlfjsdf sldfj 
-                sflj s sdfjsdf sdfj sdlfjsdflkjs flskdf sdfljsdf </pre>
+|:- Header -:|:- Header -:|
+|   Row      |   Row      |
+|   Row      |   Row      |

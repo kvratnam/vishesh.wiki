@@ -6,6 +6,8 @@ Welcome to the vishesh wiki!
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
-|:- Header -:|:- Header -:|
-|   Row      |   Row      |
-|   Row      |   Row      |
+|:- Year -|:- Make  -|:- Model                         -:| 
+  1997,      Ford,      E350
+  1999,      Chevy,    "Venture ""Extended Edition"""
+  1999,      Chevy,    "Venture ""Extended Edition
+  1996,      Jeep,      Grand Cherokee

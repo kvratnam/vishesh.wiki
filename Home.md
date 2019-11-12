@@ -6,6 +6,22 @@ Welcome to the vishesh wiki!
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
+.cell {
+  border-collapse: collapse;
+  border: 1px solid pink;
+  
+  padding: 5px 10px;
+}
+
+.table {
+  border-collapse: collapse;
+  border-style: hidden;
+}
+
+.table-head > .row {
+  border-collapse: collapse;
+  border: 2px solid pink;
+}
 <table class="table">
   <thead class="table-head">
     <tr class="row">

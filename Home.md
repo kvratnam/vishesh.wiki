@@ -6,10 +6,17 @@ Welcome to the vishesh wiki!
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
- <ol="">
-<li>First item</li>
-<li>Second item</li>
-<li>Third item</li>
-<li>Fourth item</li>
-</ol>
-
+{| class="wikitable"
+|-
+! Header C1
+! Header C2
+! Header C3
+|-
+| R1C1
+| R1C2
+| R1C3
+|-
+| R2C1
+| R2C2
+| R2C3
+|}

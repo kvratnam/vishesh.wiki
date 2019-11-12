@@ -6,6 +6,34 @@ Welcome to the vishesh wiki!
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
-[]()  | 
-------|------
-Row 1 | row 2
+<table class="table">
+  <thead class="table-head">
+    <tr class="row">
+      <td class="cell">Foo</td>
+      <td class="cell">Bar</td>
+      <td class="cell">Baz</td>
+    </tr>
+  </thead>
+  <tbody class="table-body">
+    <tr class="row">
+      <td class="cell">Cool</td>
+      <td class="cell">Cool</td>
+      <td class="cell">Cool</td>
+    </tr>
+    <tr class="row">
+      <td class="cell">Cool</td>
+      <td class="cell">Cool</td>
+      <td class="cell">Cool</td>
+    </tr>
+    <tr class="row">
+      <td class="cell">Cool</td>
+      <td class="cell">Cool</td>
+      <td class="cell">Cool</td>
+    </tr>
+    <tr class="row">
+      <td class="cell">Cool</td>
+      <td class="cell">Cool</td>
+      <td class="cell">Cool</td>
+    </tr>
+  </tbody>
+</table>

@@ -8,8 +8,8 @@ Welcome to the vishesh wiki!
 
 <dl>
    
-  <dd>**1**&nbsp;&nbsp;&nbsp;&nbsp;This is the definition of the first term.This is the definition of the first termThis is the definition of the first term;</dd>
+ <p><pre> <dd>**1**&nbsp;&nbsp;&nbsp;&nbsp;This is the definition of the first term.This is the definition of the first termThis is the definition of the first term;</dd>
   <dt>Second Term</dt>
   <dd>This is one definition of the second term. </dd>
   <dd>This is another definition of the second term.</dd>
-</dl>
+</dl></pre></p>

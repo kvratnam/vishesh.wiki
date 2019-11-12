@@ -6,17 +6,12 @@ Welcome to the vishesh wiki!
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
-{| class="wikitable"
+{|
+|+ The table's caption
 |-
-! Header C1
-! Header C2
-! Header C3
+|Cell 1 || Cell 2 || Cell 3
 |-
-| R1C1
-| R1C2
-| R1C3
-|-
-| R2C1
-| R2C2
-| R2C3
+|Cell A
+|Cell B
+|Cell C
 |}

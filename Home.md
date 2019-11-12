@@ -6,7 +6,7 @@ Welcome to the vishesh wiki!
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
- <table>
+ <table boarder=0>
 <thead>
 <tr>
 <th>abc</th>

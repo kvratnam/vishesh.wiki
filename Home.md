@@ -6,14 +6,10 @@ Welcome to the vishesh wiki!
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
-
-<div class="row">
-  <div class="col-md-8" markdown="1">
-  Some text.
-  </div>
-  <div class="col-md-4" markdown="1">
-  <!-- ![Alt Text](../img/folder/blah.jpg) -->
-  Hellooooooo
-  </div>
-</div>
+ | 1 	| helll 	|
+|---	|-------	|
+| 2 	| jjgj 	|
+| 3 	| ghfgh 	|
+|  	|  	|
+ 
 

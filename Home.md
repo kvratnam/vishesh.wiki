@@ -9,6 +9,9 @@ Welcome to the vishesh wiki!
 $ cat example.md
 aa|bb|cc
 --|--|--
-ee|ff|gg 
-
-$ markdown-pdf example.md
+ee|ff|gg
+$ cat custom.css
+td, th {
+    border: 1px solid grey
+}
+$ markdown-pdf --css-path='custom.css' example.md

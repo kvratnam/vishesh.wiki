@@ -6,11 +6,6 @@ Welcome to the vishesh wiki!
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
-<pre><code class="language-c">int foo (void) 
-{
-    int i;
-}
-</code></pre>
 
 # Rule 1
 Description for rule 1.

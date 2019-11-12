@@ -6,7 +6,7 @@ Welcome to the vishesh wiki!
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
- {| class="wikitable" style="text-align: center; width: 200px; height: 200px;"
+ { | class="wikitable" style="text-align: center; width: 200px; height: 200px;"
 |+ Multiplication table
 |-
 ! ×

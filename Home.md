@@ -6,7 +6,7 @@ Welcome to the vishesh wiki!
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
- <ol>
+ <ol="">
 <li>First item</li>
 <li>Second item</li>
 <li>Third item</li>

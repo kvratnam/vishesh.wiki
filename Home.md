@@ -6,15 +6,13 @@ Welcome to the vishesh wiki!
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
- <dl>
-<dt>Apple</dt>
-<dd>
-<p>Pomaceous fruit of plants of the genus Malus in 
-the family Rosaceae.</p>
-</dd>
-
-<dt>Orange</dt>
-<dd>
-<p>The fruit of an evergreen tree of the genus Citrus.</p>
-</dd>
-</dl>
+<table border="0">
+ <tr>
+    <td><b style="font-size:30px">Title</b></td>
+    <td><b style="font-size:30px">Title 2</b></td>
+ </tr>
+ <tr>
+    <td>Lorem ipsum ...</td>
+    <td>Lorem ipsum ...</td>
+ </tr>
+</table>

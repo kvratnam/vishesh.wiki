@@ -42,7 +42,7 @@
 # This is UnOrdered list
 * First Name
 - Second Name
-. Third Name
-_ Fourth Name
-& Fifth Name
+- Third Name
++ Fourth Name
++ Fifth Name
 

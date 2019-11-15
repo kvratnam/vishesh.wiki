@@ -54,6 +54,9 @@
   This is __Bold Text2__
 
   This is *Italic Text*   
-  This is _Italic Text2_
+  This is _Italic Text2_  
+  This is ***Bold & Italic Text***   
+  This is ___Bold & Italic Text2___  
+  This Is **_Bold & Italic Text3_**
 
 

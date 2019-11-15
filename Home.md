@@ -54,5 +54,6 @@
   This is __Bold Text2__
 
   This is *Italic Text*
+  This is _Italic Text2_
 
 
